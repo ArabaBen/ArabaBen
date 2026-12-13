@@ -2,7 +2,7 @@
 <p> I am a coder👩🏾‍💻, designer🎨, and support specailist🪄✨ who focuses on accessibility-first approach to designs and social problems. I utilize my degree concentration in both sociology and CS to develop solutions through art, digital designs, and physical projects.  
   <br>
  *🔭 I recently completed seriers of educational web-based game. It's focus is on food, healthy habits and fun food related facts.<br> 
-  *🌱<b> I’m currently in pursuit of my Masters of Arts </b><br>
+  *🌱<b> I’m currently in pursuit of my Masters and building my passion project </b><br>
   *📫 You can reach me: <a href="mailto:araba.b.ocran@gmail.com">araba.b.ocran@gmail.com</a> or <a href="mailto:bntuma,art@gmail.com@gmail.com">bntuma.art@gmail.com</a><br>
 </p>
 <p> Check out my ✨<strong> updated portfolio</strong>✨ here: <a href="https://arababen.github.io/Bntuma/mywrk.html">Bntuma.com/mywrk</a></p>
